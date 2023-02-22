@@ -1,3 +1,6 @@
+# Source
+<div class="csl-entry">Maldonado, R. M., &#38; Harabagiu, S. M. (2019). Bootstrapping Adversarial Learning of Biomedical Ontology Alignments. <i>AMIA ... Annual Symposium Proceedings. AMIA Symposium</i>, <i>2019</i>, 627–636.</div>
+
 # Data and Source Code
 Data: SNOMEDCT, NCI Thesaurus and the foundation model of anatomy
 
