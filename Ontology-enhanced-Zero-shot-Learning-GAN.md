@@ -1,3 +1,6 @@
+# Source
+<div class="csl-entry">Geng, Y., Chen, J., Chen, Z., Pan, J. Z., Ye, Z., Yuan, Z., Jia, Y., &#38; Chen, H. (2021). <i>OntoZSL: Ontology-enhanced Zero-shot Learning</i>.</div>
+
 # Data and Source code
 github: [GitHub - genggengcss/OntoZSL](https://github.com/genggengcss/OntoZSL)
 
