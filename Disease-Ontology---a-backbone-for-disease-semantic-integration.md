@@ -1,3 +1,6 @@
+# Source
+<div class="csl-entry">Schriml, L. M., Arze, C., Nadendla, S., Chang, Y.-W. W., Mazaitis, M., Felix, V., Feng, G., &#38; Kibbe, W. A. (2012). Disease Ontology: a backbone for disease semantic integration. <i>Nucleic Acids Research</i>, <i>40</i>(D1), D940–D946. https://doi.org/10.1093/nar/gkr972</div>
+
 # Data and Source Code
 github: [https://github.com/IGS/disease-ontology](https://github.com/IGS/disease-ontology)
 
